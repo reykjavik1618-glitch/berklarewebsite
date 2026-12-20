@@ -9,6 +9,8 @@
 <meta property="og:description" content="法律相談にたどり着くまでの距離を、縮めていく。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.berklare.com/">
+<link rel="alternate" hreflang="ja" href="https://www.berklare.com/">
+<link rel="alternate" hreflang="en" href="https://www.berklare.com/en/">
 <meta name="theme-color" content="#F4F0F3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -312,6 +314,9 @@
   footer .meta { display: flex; gap: 24px; flex-wrap: wrap; }
   footer a { text-decoration: none; }
   footer a:hover { text-decoration: underline; }
+  nav a.lang { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
+  nav a.lang:hover { border-color: var(--plum); }
+  @media (max-width: 860px) { nav a.lang { order: -1; padding: 0 10px; } }
 </style>
 </head>
 <body>
@@ -328,6 +333,7 @@
       <a href="#company">会社概要</a>
       <a href="#history">沿革</a>
       <a href="#contact" class="nav-cta">お問い合わせ</a>
+      <a href="/en/" class="lang" lang="en" hreflang="en">EN</a>
     </nav>
   </div>
 </header>
